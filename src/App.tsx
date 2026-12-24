@@ -117,7 +117,7 @@ export default function App() {
             id="invitation"
             className="relative min-h-screen w-full overflow-hidden"
             style={{
-              backgroundImage: "url('/sukurabg.jpeg')",
+              backgroundImage: "url('/BAYO5.jpg')",
               backgroundSize: "cover",
               backgroundPosition: "center",
               backgroundRepeat: "no-repeat",
